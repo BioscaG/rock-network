@@ -1,3 +1,491 @@
-id,name,content_len
-band1,The Beatles,12345
-artist5,John Lennon,9800
+id,name,url,content_len
+10_Years_(band),10 Years (band),https://en.wikipedia.org/wiki/10_Years_%28band%29,10833
+10cc,10cc,https://en.wikipedia.org/wiki/10cc,42331
+3_Doors_Down,3 Doors Down,https://en.wikipedia.org/wiki/3_Doors_Down,19260
+311_(band),311 (band),https://en.wikipedia.org/wiki/311_%28band%29,19425
+38_Special_(band),38 Special (band),https://en.wikipedia.org/wiki/38_Special_%28band%29,11566
+A_Perfect_Circle,A Perfect Circle,https://en.wikipedia.org/wiki/A_Perfect_Circle,30221
+ABBA,ABBA,https://en.wikipedia.org/wiki/ABBA,81409
+AC/DC,AC/DC,https://en.wikipedia.org/wiki/AC/DC,54606
+AFI_(band),AFI (band),https://en.wikipedia.org/wiki/AFI_%28band%29,19010
+Accept_(band),Accept (band),https://en.wikipedia.org/wiki/Accept_%28band%29,19862
+Adam_Ant,Adam Ant,https://en.wikipedia.org/wiki/Adam_Ant,40692
+Aerosmith,Aerosmith,https://en.wikipedia.org/wiki/Aerosmith,77199
+Air_Supply,Air Supply,https://en.wikipedia.org/wiki/Air_Supply,22687
+Alanis_Morissette,Alanis Morissette,https://en.wikipedia.org/wiki/Alanis_Morissette,40016
+Alice_Cooper,Alice Cooper,https://en.wikipedia.org/wiki/Alice_Cooper,64662
+Alice_Cooper_(band),Alice Cooper (band),https://en.wikipedia.org/wiki/Alice_Cooper_%28band%29,17681
+Alice_in_Chains,Alice in Chains,https://en.wikipedia.org/wiki/Alice_in_Chains,63783
+AllMusic,AllMusic,https://en.wikipedia.org/wiki/AllMusic,5438
+Alter_Bridge,Alter Bridge,https://en.wikipedia.org/wiki/Alter_Bridge,24604
+Ambrosia_(band),Ambrosia (band),https://en.wikipedia.org/wiki/Ambrosia_%28band%29,13638
+America_(band),America (band),https://en.wikipedia.org/wiki/America_%28band%29,35367
+Anthrax_(American_band),Anthrax (American band),https://en.wikipedia.org/wiki/Anthrax_%28American_band%29,33918
+April_Wine,April Wine,https://en.wikipedia.org/wiki/April_Wine,16197
+Arcade_Fire,Arcade Fire,https://en.wikipedia.org/wiki/Arcade_Fire,37024
+Arctic_Monkeys,Arctic Monkeys,https://en.wikipedia.org/wiki/Arctic_Monkeys,42803
+Asia_(band),Asia (band),https://en.wikipedia.org/wiki/Asia_%28band%29,36592
+Audioslave,Audioslave,https://en.wikipedia.org/wiki/Audioslave,30034
+Avenged_Sevenfold,Avenged Sevenfold,https://en.wikipedia.org/wiki/Avenged_Sevenfold,32274
+Avril_Lavigne,Avril Lavigne,https://en.wikipedia.org/wiki/Avril_Lavigne,50405
+Awolnation,Awolnation,https://en.wikipedia.org/wiki/Awolnation,18041
+Bachman–Turner_Overdrive,Bachman–Turner Overdrive,https://en.wikipedia.org/wiki/Bachman%E2%80%93Turner_Overdrive,37149
+Bad_Company,Bad Company,https://en.wikipedia.org/wiki/Bad_Company,21346
+Badfinger,Badfinger,https://en.wikipedia.org/wiki/Badfinger,41558
+Barenaked_Ladies,Barenaked Ladies,https://en.wikipedia.org/wiki/Barenaked_Ladies,28433
+Bay_City_Rollers,Bay City Rollers,https://en.wikipedia.org/wiki/Bay_City_Rollers,31636
+Beastie_Boys,Beastie Boys,https://en.wikipedia.org/wiki/Beastie_Boys,36035
+Beck,Beck,https://en.wikipedia.org/wiki/Beck,43673
+Bee_Gees,Bee Gees,https://en.wikipedia.org/wiki/Bee_Gees,55538
+Ben_Folds_Five,Ben Folds Five,https://en.wikipedia.org/wiki/Ben_Folds_Five,6601
+Bill_Haley_&_His_Comets,Bill Haley & His Comets,https://en.wikipedia.org/wiki/Bill_Haley_%26_His_Comets,39196
+Billy_Idol,Billy Idol,https://en.wikipedia.org/wiki/Billy_Idol,21448
+Billy_Joel,Billy Joel,https://en.wikipedia.org/wiki/Billy_Joel,63780
+Billy_Squier,Billy Squier,https://en.wikipedia.org/wiki/Billy_Squier,17391
+Billy_Talent,Billy Talent,https://en.wikipedia.org/wiki/Billy_Talent,21917
+Black_Sabbath,Black Sabbath,https://en.wikipedia.org/wiki/Black_Sabbath,86529
+Black_Stone_Cherry,Black Stone Cherry,https://en.wikipedia.org/wiki/Black_Stone_Cherry,8246
+Black_Veil_Brides,Black Veil Brides,https://en.wikipedia.org/wiki/Black_Veil_Brides,21016
+Blink-182,Blink-182,https://en.wikipedia.org/wiki/Blink-182,38997
+Blondie_(band),Blondie (band),https://en.wikipedia.org/wiki/Blondie_%28band%29,32194
+Bloodhound_Gang,Bloodhound Gang,https://en.wikipedia.org/wiki/Bloodhound_Gang,13645
+Blue_October,Blue October,https://en.wikipedia.org/wiki/Blue_October,23447
+Blue_Öyster_Cult,Blue Öyster Cult,https://en.wikipedia.org/wiki/Blue_%C3%96yster_Cult,33278
+Blues_Traveler,Blues Traveler,https://en.wikipedia.org/wiki/Blues_Traveler,16328
+Blur_(band),Blur (band),https://en.wikipedia.org/wiki/Blur_%28band%29,28607
+Bo_Diddley,Bo Diddley,https://en.wikipedia.org/wiki/Bo_Diddley,29117
+Bob_Dylan,Bob Dylan,https://en.wikipedia.org/wiki/Bob_Dylan,99579
+Bob_Seger,Bob Seger,https://en.wikipedia.org/wiki/Bob_Seger,27818
+Bon_Jovi,Bon Jovi,https://en.wikipedia.org/wiki/Bon_Jovi,37045
+Boston_(band),Boston (band),https://en.wikipedia.org/wiki/Boston_%28band%29,25869
+Bowling_for_Soup,Bowling for Soup,https://en.wikipedia.org/wiki/Bowling_for_Soup,31441
+Boys_Like_Girls,Boys Like Girls,https://en.wikipedia.org/wiki/Boys_Like_Girls,17259
+Bread_(band),Bread (band),https://en.wikipedia.org/wiki/Bread_%28band%29,10714
+Breaking_Benjamin,Breaking Benjamin,https://en.wikipedia.org/wiki/Breaking_Benjamin,35298
+Bring_Me_the_Horizon,Bring Me the Horizon,https://en.wikipedia.org/wiki/Bring_Me_the_Horizon,36652
+Bruce_Springsteen,Bruce Springsteen,https://en.wikipedia.org/wiki/Bruce_Springsteen,64781
+Bryan_Adams,Bryan Adams,https://en.wikipedia.org/wiki/Bryan_Adams,63796
+Bryan_Ferry,Bryan Ferry,https://en.wikipedia.org/wiki/Bryan_Ferry,31021
+Buckcherry,Buckcherry,https://en.wikipedia.org/wiki/Buckcherry,12231
+Buddy_Holly,Buddy Holly,https://en.wikipedia.org/wiki/Buddy_Holly,43494
+Bullet_for_My_Valentine,Bullet for My Valentine,https://en.wikipedia.org/wiki/Bullet_for_My_Valentine,25068
+Bush_(British_band),Bush (British band),https://en.wikipedia.org/wiki/Bush_%28British_band%29,18162
+Cage_the_Elephant,Cage the Elephant,https://en.wikipedia.org/wiki/Cage_the_Elephant,20215
+Cake_(band),Cake (band),https://en.wikipedia.org/wiki/Cake_%28band%29,22663
+Canned_Heat,Canned Heat,https://en.wikipedia.org/wiki/Canned_Heat,31259
+Catfish_and_the_Bottlemen,Catfish and the Bottlemen,https://en.wikipedia.org/wiki/Catfish_and_the_Bottlemen,14612
+Charlie_Daniels,Charlie Daniels,https://en.wikipedia.org/wiki/Charlie_Daniels,16173
+Cheap_Trick,Cheap Trick,https://en.wikipedia.org/wiki/Cheap_Trick,15890
+Chevelle_(band),Chevelle (band),https://en.wikipedia.org/wiki/Chevelle_%28band%29,21660
+Chicago_(band),Chicago (band),https://en.wikipedia.org/wiki/Chicago_%28band%29,55583
+Chris_Cornell,Chris Cornell,https://en.wikipedia.org/wiki/Chris_Cornell,74288
+Chris_Rea,Chris Rea,https://en.wikipedia.org/wiki/Chris_Rea,25160
+Chris_de_Burgh,Chris de Burgh,https://en.wikipedia.org/wiki/Chris_de_Burgh,11935
+Christopher_Cross,Christopher Cross,https://en.wikipedia.org/wiki/Christopher_Cross,11171
+Chubby_Checker,Chubby Checker,https://en.wikipedia.org/wiki/Chubby_Checker,11933
+Chuck_Berry,Chuck Berry,https://en.wikipedia.org/wiki/Chuck_Berry,27585
+Cinderella_(band),Cinderella (band),https://en.wikipedia.org/wiki/Cinderella_%28band%29,11214
+Coheed_and_Cambria,Coheed and Cambria,https://en.wikipedia.org/wiki/Coheed_and_Cambria,23529
+Cold_Chisel,Cold Chisel,https://en.wikipedia.org/wiki/Cold_Chisel,28381
+Coldplay,Coldplay,https://en.wikipedia.org/wiki/Coldplay,73788
+Collective_Soul,Collective Soul,https://en.wikipedia.org/wiki/Collective_Soul,19114
+Counting_Crows,Counting Crows,https://en.wikipedia.org/wiki/Counting_Crows,23301
+Crash_Test_Dummies,Crash Test Dummies,https://en.wikipedia.org/wiki/Crash_Test_Dummies,16880
+Cream_(band),Cream (band),https://en.wikipedia.org/wiki/Cream_%28band%29,22922
+Creed_(band),Creed (band),https://en.wikipedia.org/wiki/Creed_%28band%29,23691
+Creedence_Clearwater_Revival,Creedence Clearwater Revival,https://en.wikipedia.org/wiki/Creedence_Clearwater_Revival,33265
+"Crosby,_Stills,_Nash_&_Young","Crosby, Stills, Nash & Young",https://en.wikipedia.org/wiki/Crosby%2C_Stills%2C_Nash_%26_Young,46342
+Crowded_House,Crowded House,https://en.wikipedia.org/wiki/Crowded_House,29746
+Dallas_Green_(musician),Dallas Green (musician),https://en.wikipedia.org/wiki/Dallas_Green_%28musician%29,15665
+Damn_Yankees_(band),Damn Yankees (band),https://en.wikipedia.org/wiki/Damn_Yankees_%28band%29,7437
+Dan_Fogelberg,Dan Fogelberg,https://en.wikipedia.org/wiki/Dan_Fogelberg,10357
+Dashboard_Confessional,Dashboard Confessional,https://en.wikipedia.org/wiki/Dashboard_Confessional,11871
+Daughtry_(band),Daughtry (band),https://en.wikipedia.org/wiki/Daughtry_%28band%29,19951
+Dave_Matthews_Band,Dave Matthews Band,https://en.wikipedia.org/wiki/Dave_Matthews_Band,36628
+David_Bowie,David Bowie,https://en.wikipedia.org/wiki/David_Bowie,96021
+Days_of_the_New,Days of the New,https://en.wikipedia.org/wiki/Days_of_the_New,11103
+Death_Cab_for_Cutie,Death Cab for Cutie,https://en.wikipedia.org/wiki/Death_Cab_for_Cutie,23660
+Deep_Purple,Deep Purple,https://en.wikipedia.org/wiki/Deep_Purple,56856
+Def_Leppard,Def Leppard,https://en.wikipedia.org/wiki/Def_Leppard,45114
+Deftones,Deftones,https://en.wikipedia.org/wiki/Deftones,34889
+Depeche_Mode,Depeche Mode,https://en.wikipedia.org/wiki/Depeche_Mode,47661
+Dio_(band),Dio (band),https://en.wikipedia.org/wiki/Dio_%28band%29,14706
+Dire_Straits,Dire Straits,https://en.wikipedia.org/wiki/Dire_Straits,39513
+Disturbed_(band),Disturbed (band),https://en.wikipedia.org/wiki/Disturbed_%28band%29,28554
+Don_Henley,Don Henley,https://en.wikipedia.org/wiki/Don_Henley,23766
+Donovan,Donovan,https://en.wikipedia.org/wiki/Donovan,41590
+Dr._Hook_&_the_Medicine_Show,Dr. Hook & the Medicine Show,https://en.wikipedia.org/wiki/Dr._Hook_%26_the_Medicine_Show,11591
+Dropkick_Murphys,Dropkick Murphys,https://en.wikipedia.org/wiki/Dropkick_Murphys,45587
+Drowning_Pool,Drowning Pool,https://en.wikipedia.org/wiki/Drowning_Pool,10839
+Duane_Eddy,Duane Eddy,https://en.wikipedia.org/wiki/Duane_Eddy,15651
+Duran_Duran,Duran Duran,https://en.wikipedia.org/wiki/Duran_Duran,59330
+Eagles_(band),Eagles (band),https://en.wikipedia.org/wiki/Eagles_%28band%29,42586
+Echo_&_the_Bunnymen,Echo & the Bunnymen,https://en.wikipedia.org/wiki/Echo_%26_the_Bunnymen,28891
+Eddie_Cochran,Eddie Cochran,https://en.wikipedia.org/wiki/Eddie_Cochran,23171
+Eddie_Money,Eddie Money,https://en.wikipedia.org/wiki/Eddie_Money,9377
+Edgar_Winter,Edgar Winter,https://en.wikipedia.org/wiki/Edgar_Winter,7234
+Electric_Light_Orchestra,Electric Light Orchestra,https://en.wikipedia.org/wiki/Electric_Light_Orchestra,28525
+Elton_John,Elton John,https://en.wikipedia.org/wiki/Elton_John,79166
+Elvis_Costello,Elvis Costello,https://en.wikipedia.org/wiki/Elvis_Costello,84451
+Elvis_Presley,Elvis Presley,https://en.wikipedia.org/wiki/Elvis_Presley,96019
+"Emerson,_Lake_&_Palmer","Emerson, Lake & Palmer",https://en.wikipedia.org/wiki/Emerson%2C_Lake_%26_Palmer,31135
+England_Dan_&_John_Ford_Coley,England Dan & John Ford Coley,https://en.wikipedia.org/wiki/England_Dan_%26_John_Ford_Coley,5900
+Eric_Clapton,Eric Clapton,https://en.wikipedia.org/wiki/Eric_Clapton,79276
+Europe_(band),Europe (band),https://en.wikipedia.org/wiki/Europe_%28band%29,16880
+Evanescence,Evanescence,https://en.wikipedia.org/wiki/Evanescence,55637
+Everclear_(band),Everclear (band),https://en.wikipedia.org/wiki/Everclear_%28band%29,20073
+Everlast,Everlast,https://en.wikipedia.org/wiki/Everlast,12882
+Extreme_(band),Extreme (band),https://en.wikipedia.org/wiki/Extreme_%28band%29,13960
+Faces_(band),Faces (band),https://en.wikipedia.org/wiki/Faces_%28band%29,15688
+Faith_No_More,Faith No More,https://en.wikipedia.org/wiki/Faith_No_More,29578
+Fall_Out_Boy,Fall Out Boy,https://en.wikipedia.org/wiki/Fall_Out_Boy,52037
+Fats_Domino,Fats Domino,https://en.wikipedia.org/wiki/Fats_Domino,22356
+Filter_(band),Filter (band),https://en.wikipedia.org/wiki/Filter_%28band%29,17871
+Finger_Eleven,Finger Eleven,https://en.wikipedia.org/wiki/Finger_Eleven,10640
+FireHouse,FireHouse,https://en.wikipedia.org/wiki/FireHouse,11776
+Five_Finger_Death_Punch,Five Finger Death Punch,https://en.wikipedia.org/wiki/Five_Finger_Death_Punch,20106
+Five_for_Fighting,Five for Fighting,https://en.wikipedia.org/wiki/Five_for_Fighting,22547
+Fleetwood_Mac,Fleetwood Mac,https://en.wikipedia.org/wiki/Fleetwood_Mac,54853
+Flogging_Molly,Flogging Molly,https://en.wikipedia.org/wiki/Flogging_Molly,8646
+Florence_and_the_Machine,Florence and the Machine,https://en.wikipedia.org/wiki/Florence_and_the_Machine,26896
+Flyleaf_(band),Flyleaf (band),https://en.wikipedia.org/wiki/Flyleaf_%28band%29,15614
+Foals_(band),Foals (band),https://en.wikipedia.org/wiki/Foals_%28band%29,17095
+Foo_Fighters,Foo Fighters,https://en.wikipedia.org/wiki/Foo_Fighters,36893
+Foreigner_(band),Foreigner (band),https://en.wikipedia.org/wiki/Foreigner_%28band%29,42994
+Foster_the_People,Foster the People,https://en.wikipedia.org/wiki/Foster_the_People,28045
+Frank_Zappa,Frank Zappa,https://en.wikipedia.org/wiki/Frank_Zappa,87206
+Franz_Ferdinand_(band),Franz Ferdinand (band),https://en.wikipedia.org/wiki/Franz_Ferdinand_%28band%29,23491
+Fuel_(band),Fuel (band),https://en.wikipedia.org/wiki/Fuel_%28band%29,18042
+Fun_(band),Fun (band),https://en.wikipedia.org/wiki/Fun_%28band%29,10061
+Funkadelic,Funkadelic,https://en.wikipedia.org/wiki/Funkadelic,11043
+Garbage_(band),Garbage (band),https://en.wikipedia.org/wiki/Garbage_%28band%29,40218
+Gary_Glitter,Gary Glitter,https://en.wikipedia.org/wiki/Gary_Glitter,31340
+Gene_Vincent,Gene Vincent,https://en.wikipedia.org/wiki/Gene_Vincent,18449
+Genesis_(band),Genesis (band),https://en.wikipedia.org/wiki/Genesis_%28band%29,68916
+George_Harrison,George Harrison,https://en.wikipedia.org/wiki/George_Harrison,70359
+George_Thorogood,George Thorogood,https://en.wikipedia.org/wiki/George_Thorogood,12399
+Ghost_(Swedish_band),Ghost (Swedish band),https://en.wikipedia.org/wiki/Ghost_%28Swedish_band%29,35695
+Gin_Blossoms,Gin Blossoms,https://en.wikipedia.org/wiki/Gin_Blossoms,10452
+Glenn_Frey,Glenn Frey,https://en.wikipedia.org/wiki/Glenn_Frey,12322
+Godsmack,Godsmack,https://en.wikipedia.org/wiki/Godsmack,20458
+Golden_Earring,Golden Earring,https://en.wikipedia.org/wiki/Golden_Earring,9022
+Goo_Goo_Dolls,Goo Goo Dolls,https://en.wikipedia.org/wiki/Goo_Goo_Dolls,13956
+Good_Charlotte,Good Charlotte,https://en.wikipedia.org/wiki/Good_Charlotte,24502
+Grand_Funk_Railroad,Grand Funk Railroad,https://en.wikipedia.org/wiki/Grand_Funk_Railroad,17040
+Grateful_Dead,Grateful Dead,https://en.wikipedia.org/wiki/Grateful_Dead,50459
+Great_White,Great White,https://en.wikipedia.org/wiki/Great_White,24336
+Green_Day,Green Day,https://en.wikipedia.org/wiki/Green_Day,55773
+Greta_Van_Fleet,Greta Van Fleet,https://en.wikipedia.org/wiki/Greta_Van_Fleet,13523
+Guns_N'_Roses,Guns N' Roses,https://en.wikipedia.org/wiki/Guns_N%27_Roses,76255
+Halestorm,Halestorm,https://en.wikipedia.org/wiki/Halestorm,9974
+Hall_&_Oates,Hall & Oates,https://en.wikipedia.org/wiki/Hall_%26_Oates,31016
+Harry_Chapin,Harry Chapin,https://en.wikipedia.org/wiki/Harry_Chapin,22457
+Harry_Nilsson,Harry Nilsson,https://en.wikipedia.org/wiki/Harry_Nilsson,32823
+Heart_(band),Heart (band),https://en.wikipedia.org/wiki/Heart_%28band%29,27254
+Herman's_Hermits,Herman's Hermits,https://en.wikipedia.org/wiki/Herman%27s_Hermits,18462
+Highly_Suspect,Highly Suspect,https://en.wikipedia.org/wiki/Highly_Suspect,5538
+Hinder,Hinder,https://en.wikipedia.org/wiki/Hinder,17631
+Hole_(band),Hole (band),https://en.wikipedia.org/wiki/Hole_%28band%29,36812
+Hoobastank,Hoobastank,https://en.wikipedia.org/wiki/Hoobastank,11190
+Hootie_&_the_Blowfish,Hootie & the Blowfish,https://en.wikipedia.org/wiki/Hootie_%26_the_Blowfish,12600
+Huey_Lewis_and_the_News,Huey Lewis and the News,https://en.wikipedia.org/wiki/Huey_Lewis_and_the_News,16977
+INXS,INXS,https://en.wikipedia.org/wiki/INXS,31882
+Ian_Dury,Ian Dury,https://en.wikipedia.org/wiki/Ian_Dury,24045
+Icehouse_(band),Icehouse (band),https://en.wikipedia.org/wiki/Icehouse_%28band%29,23693
+Iggy_Pop,Iggy Pop,https://en.wikipedia.org/wiki/Iggy_Pop,46813
+Imagine_Dragons,Imagine Dragons,https://en.wikipedia.org/wiki/Imagine_Dragons,29356
+Incubus_(band),Incubus (band),https://en.wikipedia.org/wiki/Incubus_%28band%29,36892
+Interpol_(band),Interpol (band),https://en.wikipedia.org/wiki/Interpol_%28band%29,15290
+Iron_Maiden,Iron Maiden,https://en.wikipedia.org/wiki/Iron_Maiden,51535
+Jack_White,Jack White,https://en.wikipedia.org/wiki/Jack_White,47501
+Jackson_Browne,Jackson Browne,https://en.wikipedia.org/wiki/Jackson_Browne,25932
+James_Blunt,James Blunt,https://en.wikipedia.org/wiki/James_Blunt,25123
+James_Taylor,James Taylor,https://en.wikipedia.org/wiki/James_Taylor,42856
+Jane's_Addiction,Jane's Addiction,https://en.wikipedia.org/wiki/Jane%27s_Addiction,36108
+Janis_Joplin,Janis Joplin,https://en.wikipedia.org/wiki/Janis_Joplin,54204
+Jeff_Buckley,Jeff Buckley,https://en.wikipedia.org/wiki/Jeff_Buckley,34622
+Jefferson_Airplane,Jefferson Airplane,https://en.wikipedia.org/wiki/Jefferson_Airplane,39812
+Jefferson_Starship,Jefferson Starship,https://en.wikipedia.org/wiki/Jefferson_Starship,23855
+Jerry_Lee_Lewis,Jerry Lee Lewis,https://en.wikipedia.org/wiki/Jerry_Lee_Lewis,38585
+Jet_(Australian_band),Jet (Australian band),https://en.wikipedia.org/wiki/Jet_%28Australian_band%29,21938
+Jethro_Tull_(band),Jethro Tull (band),https://en.wikipedia.org/wiki/Jethro_Tull_%28band%29,45146
+Jim_Croce,Jim Croce,https://en.wikipedia.org/wiki/Jim_Croce,12430
+Jimi_Hendrix,Jimi Hendrix,https://en.wikipedia.org/wiki/Jimi_Hendrix,78163
+Jimmy_Eat_World,Jimmy Eat World,https://en.wikipedia.org/wiki/Jimmy_Eat_World,18045
+Joan_Jett,Joan Jett,https://en.wikipedia.org/wiki/Joan_Jett,27944
+Joe_Cocker,Joe Cocker,https://en.wikipedia.org/wiki/Joe_Cocker,23404
+Joe_Satriani,Joe Satriani,https://en.wikipedia.org/wiki/Joe_Satriani,22097
+Joe_Walsh,Joe Walsh,https://en.wikipedia.org/wiki/Joe_Walsh,39312
+John_Fogerty,John Fogerty,https://en.wikipedia.org/wiki/John_Fogerty,26463
+John_Lennon,John Lennon,https://en.wikipedia.org/wiki/John_Lennon,78544
+John_Mayall,John Mayall,https://en.wikipedia.org/wiki/John_Mayall,19837
+John_Mayall_&_the_Bluesbreakers,John Mayall & the Bluesbreakers,https://en.wikipedia.org/wiki/John_Mayall_%26_the_Bluesbreakers,5978
+John_Mayer,John Mayer,https://en.wikipedia.org/wiki/John_Mayer,52303
+John_Mellencamp,John Mellencamp,https://en.wikipedia.org/wiki/John_Mellencamp,56607
+Journey_(band),Journey (band),https://en.wikipedia.org/wiki/Journey_%28band%29,37168
+Joy_Division,Joy Division,https://en.wikipedia.org/wiki/Joy_Division,26413
+Judas_Priest,Judas Priest,https://en.wikipedia.org/wiki/Judas_Priest,49623
+Kaiser_Chiefs,Kaiser Chiefs,https://en.wikipedia.org/wiki/Kaiser_Chiefs,17453
+Kaleo_(band),Kaleo (band),https://en.wikipedia.org/wiki/Kaleo_%28band%29,7493
+Kansas_(band),Kansas (band),https://en.wikipedia.org/wiki/Kansas_%28band%29,29761
+Keane_(band),Keane (band),https://en.wikipedia.org/wiki/Keane_%28band%29,30456
+Kenny_Loggins,Kenny Loggins,https://en.wikipedia.org/wiki/Kenny_Loggins,17251
+Kid_Rock,Kid Rock,https://en.wikipedia.org/wiki/Kid_Rock,34823
+Killswitch_Engage,Killswitch Engage,https://en.wikipedia.org/wiki/Killswitch_Engage,25371
+Kings_of_Leon,Kings of Leon,https://en.wikipedia.org/wiki/Kings_of_Leon,20807
+Kiss_(band),Kiss (band),https://en.wikipedia.org/wiki/Kiss_%28band%29,79417
+Korn,Korn,https://en.wikipedia.org/wiki/Korn,50579
+Lacuna_Coil,Lacuna Coil,https://en.wikipedia.org/wiki/Lacuna_Coil,19123
+Lamb_of_God_(band),Lamb of God (band),https://en.wikipedia.org/wiki/Lamb_of_God_%28band%29,25197
+Led_Zeppelin,Led Zeppelin,https://en.wikipedia.org/wiki/Led_Zeppelin,48703
+Lenny_Kravitz,Lenny Kravitz,https://en.wikipedia.org/wiki/Lenny_Kravitz,22817
+Lifehouse_(band),Lifehouse (band),https://en.wikipedia.org/wiki/Lifehouse_%28band%29,15106
+Limp_Bizkit,Limp Bizkit,https://en.wikipedia.org/wiki/Limp_Bizkit,60103
+Linda_Ronstadt,Linda Ronstadt,https://en.wikipedia.org/wiki/Linda_Ronstadt,77682
+Linkin_Park,Linkin Park,https://en.wikipedia.org/wiki/Linkin_Park,45089
+Little_Richard,Little Richard,https://en.wikipedia.org/wiki/Little_Richard,69082
+Little_River_Band,Little River Band,https://en.wikipedia.org/wiki/Little_River_Band,37885
+Live_(band),Live (band),https://en.wikipedia.org/wiki/Live_%28band%29,15805
+Living_Colour,Living Colour,https://en.wikipedia.org/wiki/Living_Colour,12061
+Lou_Reed,Lou Reed,https://en.wikipedia.org/wiki/Lou_Reed,38129
+Loverboy,Loverboy,https://en.wikipedia.org/wiki/Loverboy,12666
+Lynyrd_Skynyrd,Lynyrd Skynyrd,https://en.wikipedia.org/wiki/Lynyrd_Skynyrd,28937
+Manfred_Mann,Manfred Mann,https://en.wikipedia.org/wiki/Manfred_Mann,13230
+Manfred_Mann_(musician),Manfred Mann (musician),https://en.wikipedia.org/wiki/Manfred_Mann_%28musician%29,6377
+Manfred_Mann_Chapter_Three,Manfred Mann Chapter Three,https://en.wikipedia.org/wiki/Manfred_Mann_Chapter_Three,1115
+Manfred_Mann's_Earth_Band,Manfred Mann's Earth Band,https://en.wikipedia.org/wiki/Manfred_Mann%27s_Earth_Band,19346
+Marilyn_Manson,Marilyn Manson,https://en.wikipedia.org/wiki/Marilyn_Manson,58482
+Marilyn_Manson_(band),Marilyn Manson (band),https://en.wikipedia.org/wiki/Marilyn_Manson_%28band%29,64875
+Matchbox_Twenty,Matchbox Twenty,https://en.wikipedia.org/wiki/Matchbox_Twenty,13173
+Meat_Loaf,Meat Loaf,https://en.wikipedia.org/wiki/Meat_Loaf,37333
+Megadeth,Megadeth,https://en.wikipedia.org/wiki/Megadeth,70223
+Melissa_Etheridge,Melissa Etheridge,https://en.wikipedia.org/wiki/Melissa_Etheridge,21411
+Men_at_Work,Men at Work,https://en.wikipedia.org/wiki/Men_at_Work,19534
+Metallica,Metallica,https://en.wikipedia.org/wiki/Metallica,71159
+Michael_Martin_Murphey,Michael Martin Murphey,https://en.wikipedia.org/wiki/Michael_Martin_Murphey,26139
+Midnight_Oil,Midnight Oil,https://en.wikipedia.org/wiki/Midnight_Oil,41891
+Mike_and_the_Mechanics,Mike and the Mechanics,https://en.wikipedia.org/wiki/Mike_and_the_Mechanics,8803
+Mitch_Ryder,Mitch Ryder,https://en.wikipedia.org/wiki/Mitch_Ryder,7844
+Modest_Mouse,Modest Mouse,https://en.wikipedia.org/wiki/Modest_Mouse,15573
+Montgomery_Gentry,Montgomery Gentry,https://en.wikipedia.org/wiki/Montgomery_Gentry,23127
+Morrissey,Morrissey,https://en.wikipedia.org/wiki/Morrissey,86707
+Motörhead,Motörhead,https://en.wikipedia.org/wiki/Mot%C3%B6rhead,64498
+Mudvayne,Mudvayne,https://en.wikipedia.org/wiki/Mudvayne,13010
+Mumford_&_Sons,Mumford & Sons,https://en.wikipedia.org/wiki/Mumford_%26_Sons,25778
+Muse_(band),Muse (band),https://en.wikipedia.org/wiki/Muse_%28band%29,31433
+My_Chemical_Romance,My Chemical Romance,https://en.wikipedia.org/wiki/My_Chemical_Romance,36467
+Mötley_Crüe,Mötley Crüe,https://en.wikipedia.org/wiki/M%C3%B6tley_Cr%C3%BCe,53331
+Neil_Young,Neil Young,https://en.wikipedia.org/wiki/Neil_Young,72560
+New_York_Dolls,New York Dolls,https://en.wikipedia.org/wiki/New_York_Dolls,24606
+Nickelback,Nickelback,https://en.wikipedia.org/wiki/Nickelback,25367
+Nine_Inch_Nails,Nine Inch Nails,https://en.wikipedia.org/wiki/Nine_Inch_Nails,65889
+Nirvana_(band),Nirvana (band),https://en.wikipedia.org/wiki/Nirvana_%28band%29,36014
+No_Doubt,No Doubt,https://en.wikipedia.org/wiki/No_Doubt,24073
+Oasis_(band),Oasis (band),https://en.wikipedia.org/wiki/Oasis_%28band%29,46118
+Our_Lady_Peace,Our Lady Peace,https://en.wikipedia.org/wiki/Our_Lady_Peace,26080
+Ozzy_Osbourne,Ozzy Osbourne,https://en.wikipedia.org/wiki/Ozzy_Osbourne,68733
+P.O.D.,P.O.D.,https://en.wikipedia.org/wiki/P.O.D.,18343
+Panic!_at_the_Disco,Panic! at the Disco,https://en.wikipedia.org/wiki/Panic%21_at_the_Disco,30780
+Pantera,Pantera,https://en.wikipedia.org/wiki/Pantera,47141
+Papa_Roach,Papa Roach,https://en.wikipedia.org/wiki/Papa_Roach,29172
+Paramore,Paramore,https://en.wikipedia.org/wiki/Paramore,36203
+Parliament_(band),Parliament (band),https://en.wikipedia.org/wiki/Parliament_%28band%29,6543
+Parliament-Funkadelic,Parliament-Funkadelic,https://en.wikipedia.org/wiki/Parliament-Funkadelic,22187
+Pat_Benatar,Pat Benatar,https://en.wikipedia.org/wiki/Pat_Benatar,31362
+Paul_McCartney,Paul McCartney,https://en.wikipedia.org/wiki/Paul_McCartney,86218
+Paul_McCartney_and_Wings,Paul McCartney and Wings,https://en.wikipedia.org/wiki/Paul_McCartney_and_Wings,29465
+Pearl_Jam,Pearl Jam,https://en.wikipedia.org/wiki/Pearl_Jam,53368
+Peter_Frampton,Peter Frampton,https://en.wikipedia.org/wiki/Peter_Frampton,26101
+Peter_Gabriel,Peter Gabriel,https://en.wikipedia.org/wiki/Peter_Gabriel,57302
+Phil_Collins,Phil Collins,https://en.wikipedia.org/wiki/Phil_Collins,76769
+Pink_Floyd,Pink Floyd,https://en.wikipedia.org/wiki/Pink_Floyd,80086
+Pixies_(band),Pixies (band),https://en.wikipedia.org/wiki/Pixies_%28band%29,26105
+Poison_(American_band),Poison (American band),https://en.wikipedia.org/wiki/Poison_%28American_band%29,26331
+Pop_Evil,Pop Evil,https://en.wikipedia.org/wiki/Pop_Evil,13238
+Primus_(band),Primus (band),https://en.wikipedia.org/wiki/Primus_%28band%29,35282
+Puddle_of_Mudd,Puddle of Mudd,https://en.wikipedia.org/wiki/Puddle_of_Mudd,18405
+Queen_(band),Queen (band),https://en.wikipedia.org/wiki/Queen_%28band%29,90522
+Queens_of_the_Stone_Age,Queens of the Stone Age,https://en.wikipedia.org/wiki/Queens_of_the_Stone_Age,33931
+Queensrÿche,Queensrÿche,https://en.wikipedia.org/wiki/Queensr%C3%BFche,36723
+Quiet_Riot,Quiet Riot,https://en.wikipedia.org/wiki/Quiet_Riot,30454
+R.E.M.,R.E.M.,https://en.wikipedia.org/wiki/R.E.M.,50353
+REO_Speedwagon,REO Speedwagon,https://en.wikipedia.org/wiki/REO_Speedwagon,20464
+Radiohead,Radiohead,https://en.wikipedia.org/wiki/Radiohead,57971
+Rage_Against_the_Machine,Rage Against the Machine,https://en.wikipedia.org/wiki/Rage_Against_the_Machine,37141
+Rainbow_(rock_band),Rainbow (rock band),https://en.wikipedia.org/wiki/Rainbow_%28rock_band%29,20986
+Rammstein,Rammstein,https://en.wikipedia.org/wiki/Rammstein,57427
+Ramones,Ramones,https://en.wikipedia.org/wiki/Ramones,46865
+Ratt,Ratt,https://en.wikipedia.org/wiki/Ratt,21776
+Red_Hot_Chili_Peppers,Red Hot Chili Peppers,https://en.wikipedia.org/wiki/Red_Hot_Chili_Peppers,51307
+Ringo_Starr,Ringo Starr,https://en.wikipedia.org/wiki/Ringo_Starr,60322
+Rise_Against,Rise Against,https://en.wikipedia.org/wiki/Rise_Against,35213
+Ritchie_Valens,Ritchie Valens,https://en.wikipedia.org/wiki/Ritchie_Valens,17310
+Rob_Zombie,Rob Zombie,https://en.wikipedia.org/wiki/Rob_Zombie,36837
+Robert_Plant,Robert Plant,https://en.wikipedia.org/wiki/Robert_Plant,41511
+Rod_Stewart,Rod Stewart,https://en.wikipedia.org/wiki/Rod_Stewart,58949
+Roxy_Music,Roxy Music,https://en.wikipedia.org/wiki/Roxy_Music,30406
+Roy_Orbison,Roy Orbison,https://en.wikipedia.org/wiki/Roy_Orbison,65020
+Royal_Blood_(band),Royal Blood (band),https://en.wikipedia.org/wiki/Royal_Blood_%28band%29,9851
+Run-DMC,Run-DMC,https://en.wikipedia.org/wiki/Run-DMC,31312
+Rush_(band),Rush (band),https://en.wikipedia.org/wiki/Rush_%28band%29,65077
+Saliva_(band),Saliva (band),https://en.wikipedia.org/wiki/Saliva_%28band%29,16161
+Sam_Fender,Sam Fender,https://en.wikipedia.org/wiki/Sam_Fender,35837
+Santana_(band),Santana (band),https://en.wikipedia.org/wiki/Santana_%28band%29,20099
+Saving_Abel,Saving Abel,https://en.wikipedia.org/wiki/Saving_Abel,6821
+Scorpions_(band),Scorpions (band),https://en.wikipedia.org/wiki/Scorpions_%28band%29,33003
+Seether,Seether,https://en.wikipedia.org/wiki/Seether,17486
+Sepultura,Sepultura,https://en.wikipedia.org/wiki/Sepultura,32030
+Sex_Pistols,Sex Pistols,https://en.wikipedia.org/wiki/Sex_Pistols,51445
+Shakin'_Stevens,Shakin' Stevens,https://en.wikipedia.org/wiki/Shakin%27_Stevens,14306
+Sheryl_Crow,Sheryl Crow,https://en.wikipedia.org/wiki/Sheryl_Crow,30225
+Shinedown,Shinedown,https://en.wikipedia.org/wiki/Shinedown,23982
+Silverchair,Silverchair,https://en.wikipedia.org/wiki/Silverchair,31931
+Simon_&_Garfunkel,Simon & Garfunkel,https://en.wikipedia.org/wiki/Simon_%26_Garfunkel,33278
+Simple_Minds,Simple Minds,https://en.wikipedia.org/wiki/Simple_Minds,56378
+Simple_Plan,Simple Plan,https://en.wikipedia.org/wiki/Simple_Plan,22980
+Sixto_Rodriguez,Sixto Rodriguez,https://en.wikipedia.org/wiki/Sixto_Rodriguez,15657
+Skid_Row_(American_band),Skid Row (American band),https://en.wikipedia.org/wiki/Skid_Row_%28American_band%29,17578
+Skillet_(band),Skillet (band),https://en.wikipedia.org/wiki/Skillet_%28band%29,24437
+Slade,Slade,https://en.wikipedia.org/wiki/Slade,63734
+Slayer,Slayer,https://en.wikipedia.org/wiki/Slayer,54192
+Slipknot_(band),Slipknot (band),https://en.wikipedia.org/wiki/Slipknot_%28band%29,47591
+Sly_and_the_Family_Stone,Sly and the Family Stone,https://en.wikipedia.org/wiki/Sly_and_the_Family_Stone,29392
+Small_Faces,Small Faces,https://en.wikipedia.org/wiki/Small_Faces,23371
+Smash_Mouth,Smash Mouth,https://en.wikipedia.org/wiki/Smash_Mouth,15917
+Smokie_(band),Smokie (band),https://en.wikipedia.org/wiki/Smokie_%28band%29,14372
+Snow_Patrol,Snow Patrol,https://en.wikipedia.org/wiki/Snow_Patrol,19317
+Social_Distortion,Social Distortion,https://en.wikipedia.org/wiki/Social_Distortion,28804
+Sonic_Youth,Sonic Youth,https://en.wikipedia.org/wiki/Sonic_Youth,25321
+Soundgarden,Soundgarden,https://en.wikipedia.org/wiki/Soundgarden,47434
+Staind,Staind,https://en.wikipedia.org/wiki/Staind,17413
+Starset,Starset,https://en.wikipedia.org/wiki/Starset,10788
+Starship_(band),Starship (band),https://en.wikipedia.org/wiki/Starship_%28band%29,11389
+Status_Quo_(band),Status Quo (band),https://en.wikipedia.org/wiki/Status_Quo_%28band%29,31728
+Steely_Dan,Steely Dan,https://en.wikipedia.org/wiki/Steely_Dan,30442
+Steppenwolf_(band),Steppenwolf (band),https://en.wikipedia.org/wiki/Steppenwolf_%28band%29,13703
+Steve_Miller_Band,Steve Miller Band,https://en.wikipedia.org/wiki/Steve_Miller_Band,9696
+Steve_Vai,Steve Vai,https://en.wikipedia.org/wiki/Steve_Vai,48840
+Steve_Winwood,Steve Winwood,https://en.wikipedia.org/wiki/Steve_Winwood,17054
+Stevie_Nicks,Stevie Nicks,https://en.wikipedia.org/wiki/Stevie_Nicks,51481
+Stevie_Ray_Vaughan,Stevie Ray Vaughan,https://en.wikipedia.org/wiki/Stevie_Ray_Vaughan,57386
+Sting_(musician),Sting (musician),https://en.wikipedia.org/wiki/Sting_%28musician%29,43373
+Stone_Sour,Stone Sour,https://en.wikipedia.org/wiki/Stone_Sour,13863
+Stone_Temple_Pilots,Stone Temple Pilots,https://en.wikipedia.org/wiki/Stone_Temple_Pilots,25749
+Styx_(band),Styx (band),https://en.wikipedia.org/wiki/Styx_%28band%29,27201
+Sublime_(band),Sublime (band),https://en.wikipedia.org/wiki/Sublime_%28band%29,22449
+Sublime_with_Rome,Sublime with Rome,https://en.wikipedia.org/wiki/Sublime_with_Rome,15330
+Sum_41,Sum 41,https://en.wikipedia.org/wiki/Sum_41,30068
+Supertramp,Supertramp,https://en.wikipedia.org/wiki/Supertramp,26658
+Survivor_(band),Survivor (band),https://en.wikipedia.org/wiki/Survivor_%28band%29,21609
+System_of_a_Down,System of a Down,https://en.wikipedia.org/wiki/System_of_a_Down,32812
+T._Rex_(band),T. Rex (band),https://en.wikipedia.org/wiki/T._Rex_%28band%29,25351
+Talking_Heads,Talking Heads,https://en.wikipedia.org/wiki/Talking_Heads,16534
+Ted_Nugent,Ted Nugent,https://en.wikipedia.org/wiki/Ted_Nugent,37265
+Ten_Years_After,Ten Years After,https://en.wikipedia.org/wiki/Ten_Years_After,6489
+Tenacious_D,Tenacious D,https://en.wikipedia.org/wiki/Tenacious_D,38061
+Tesla_(band),Tesla (band),https://en.wikipedia.org/wiki/Tesla_%28band%29,12577
+The_Alan_Parsons_Project,The Alan Parsons Project,https://en.wikipedia.org/wiki/The_Alan_Parsons_Project,14085
+The_All-American_Rejects,The All-American Rejects,https://en.wikipedia.org/wiki/The_All-American_Rejects,25300
+The_Allman_Brothers_Band,The Allman Brothers Band,https://en.wikipedia.org/wiki/The_Allman_Brothers_Band,49521
+The_Animals,The Animals,https://en.wikipedia.org/wiki/The_Animals,17265
+The_B-52's,The B-52's,https://en.wikipedia.org/wiki/The_B-52%27s,20883
+The_Band,The Band,https://en.wikipedia.org/wiki/The_Band,43507
+The_Bangles,The Bangles,https://en.wikipedia.org/wiki/The_Bangles,13112
+The_Beach_Boys,The Beach Boys,https://en.wikipedia.org/wiki/The_Beach_Boys,102693
+The_Beatles,The Beatles,https://en.wikipedia.org/wiki/The_Beatles,99029
+The_Big_Bopper,The Big Bopper,https://en.wikipedia.org/wiki/The_Big_Bopper,16331
+The_Black_Crowes,The Black Crowes,https://en.wikipedia.org/wiki/The_Black_Crowes,20539
+The_Black_Keys,The Black Keys,https://en.wikipedia.org/wiki/The_Black_Keys,29516
+The_Boxtones,The Boxtones,https://en.wikipedia.org/wiki/The_Boxtones,2318
+The_Byrds,The Byrds,https://en.wikipedia.org/wiki/The_Byrds,82754
+The_Cab,The Cab,https://en.wikipedia.org/wiki/The_Cab,12255
+The_Cardigans,The Cardigans,https://en.wikipedia.org/wiki/The_Cardigans,12233
+The_Cars,The Cars,https://en.wikipedia.org/wiki/The_Cars,12143
+The_Clash,The Clash,https://en.wikipedia.org/wiki/The_Clash,45787
+The_Cranberries,The Cranberries,https://en.wikipedia.org/wiki/The_Cranberries,33942
+The_Cult,The Cult,https://en.wikipedia.org/wiki/The_Cult,46872
+The_Cure,The Cure,https://en.wikipedia.org/wiki/The_Cure,41062
+The_Dave_Clark_Five,The Dave Clark Five,https://en.wikipedia.org/wiki/The_Dave_Clark_Five,10452
+The_Doobie_Brothers,The Doobie Brothers,https://en.wikipedia.org/wiki/The_Doobie_Brothers,43083
+The_Doors,The Doors,https://en.wikipedia.org/wiki/The_Doors,47102
+The_Everly_Brothers,The Everly Brothers,https://en.wikipedia.org/wiki/The_Everly_Brothers,26459
+The_Fixx,The Fixx,https://en.wikipedia.org/wiki/The_Fixx,6774
+The_Flaming_Lips,The Flaming Lips,https://en.wikipedia.org/wiki/The_Flaming_Lips,35017
+The_Four_Seasons_(band),The Four Seasons (band),https://en.wikipedia.org/wiki/The_Four_Seasons_%28band%29,35024
+The_Fray,The Fray,https://en.wikipedia.org/wiki/The_Fray,20631
+The_Go-Go's,The Go-Go's,https://en.wikipedia.org/wiki/The_Go-Go%27s,15468
+The_Guess_Who,The Guess Who,https://en.wikipedia.org/wiki/The_Guess_Who,21433
+The_Hives,The Hives,https://en.wikipedia.org/wiki/The_Hives,16098
+The_Hollies,The Hollies,https://en.wikipedia.org/wiki/The_Hollies,27551
+The_J._Geils_Band,The J. Geils Band,https://en.wikipedia.org/wiki/The_J._Geils_Band,17563
+The_Jam,The Jam,https://en.wikipedia.org/wiki/The_Jam,20477
+The_Jesus_and_Mary_Chain,The Jesus and Mary Chain,https://en.wikipedia.org/wiki/The_Jesus_and_Mary_Chain,30311
+The_Killers,The Killers,https://en.wikipedia.org/wiki/The_Killers,38246
+The_Kinks,The Kinks,https://en.wikipedia.org/wiki/The_Kinks,58829
+The_Lovin'_Spoonful,The Lovin' Spoonful,https://en.wikipedia.org/wiki/The_Lovin%27_Spoonful,64078
+The_Lumineers,The Lumineers,https://en.wikipedia.org/wiki/The_Lumineers,22965
+The_Mamas_&_the_Papas,The Mamas & the Papas,https://en.wikipedia.org/wiki/The_Mamas_%26_the_Papas,30361
+The_Marshall_Tucker_Band,The Marshall Tucker Band,https://en.wikipedia.org/wiki/The_Marshall_Tucker_Band,14965
+The_Monkees,The Monkees,https://en.wikipedia.org/wiki/The_Monkees,53174
+The_Moody_Blues,The Moody Blues,https://en.wikipedia.org/wiki/The_Moody_Blues,53764
+The_Mothers_of_Invention,The Mothers of Invention,https://en.wikipedia.org/wiki/The_Mothers_of_Invention,18572
+The_Offspring,The Offspring,https://en.wikipedia.org/wiki/The_Offspring,33783
+The_Outfield,The Outfield,https://en.wikipedia.org/wiki/The_Outfield,12897
+The_Police,The Police,https://en.wikipedia.org/wiki/The_Police,33062
+The_Presidents_of_the_United_States_of_America_(band),The Presidents of the United States of America (band),https://en.wikipedia.org/wiki/The_Presidents_of_the_United_States_of_America_%28band%29,11117
+The_Pretenders,The Pretenders,https://en.wikipedia.org/wiki/The_Pretenders,14115
+The_Pretty_Reckless,The Pretty Reckless,https://en.wikipedia.org/wiki/The_Pretty_Reckless,15733
+The_Rolling_Stones,The Rolling Stones,https://en.wikipedia.org/wiki/The_Rolling_Stones,92323
+The_Script,The Script,https://en.wikipedia.org/wiki/The_Script,17840
+The_Smashing_Pumpkins,The Smashing Pumpkins,https://en.wikipedia.org/wiki/The_Smashing_Pumpkins,49669
+The_Smiths,The Smiths,https://en.wikipedia.org/wiki/The_Smiths,43825
+The_Stone_Roses,The Stone Roses,https://en.wikipedia.org/wiki/The_Stone_Roses,29753
+The_Strokes,The Strokes,https://en.wikipedia.org/wiki/The_Strokes,29014
+The_Sweet,The Sweet,https://en.wikipedia.org/wiki/The_Sweet,47039
+The_Tragically_Hip,The Tragically Hip,https://en.wikipedia.org/wiki/The_Tragically_Hip,29360
+The_Used,The Used,https://en.wikipedia.org/wiki/The_Used,19974
+The_Velvet_Underground,The Velvet Underground,https://en.wikipedia.org/wiki/The_Velvet_Underground,45005
+The_Verve,The Verve,https://en.wikipedia.org/wiki/The_Verve,18329
+The_White_Stripes,The White Stripes,https://en.wikipedia.org/wiki/The_White_Stripes,50994
+The_Who,The Who,https://en.wikipedia.org/wiki/The_Who,72876
+The_Yardbirds,The Yardbirds,https://en.wikipedia.org/wiki/The_Yardbirds,30599
+The_Zombies,The Zombies,https://en.wikipedia.org/wiki/The_Zombies,24210
+Theory_of_a_Deadman,Theory of a Deadman,https://en.wikipedia.org/wiki/Theory_of_a_Deadman,10135
+Thin_Lizzy,Thin Lizzy,https://en.wikipedia.org/wiki/Thin_Lizzy,48382
+Third_Eye_Blind,Third Eye Blind,https://en.wikipedia.org/wiki/Third_Eye_Blind,33159
+Thirty_Seconds_to_Mars,Thirty Seconds to Mars,https://en.wikipedia.org/wiki/Thirty_Seconds_to_Mars,25431
+Thousand_Foot_Krutch,Thousand Foot Krutch,https://en.wikipedia.org/wiki/Thousand_Foot_Krutch,13884
+Three_Days_Grace,Three Days Grace,https://en.wikipedia.org/wiki/Three_Days_Grace,34630
+Three_Dog_Night,Three Dog Night,https://en.wikipedia.org/wiki/Three_Dog_Night,13841
+Tom_Petty,Tom Petty,https://en.wikipedia.org/wiki/Tom_Petty,28583
+Tom_Petty_and_the_Heartbreakers,Tom Petty and the Heartbreakers,https://en.wikipedia.org/wiki/Tom_Petty_and_the_Heartbreakers,22365
+Tommy_James_and_the_Shondells,Tommy James and the Shondells,https://en.wikipedia.org/wiki/Tommy_James_and_the_Shondells,10123
+Tool_(band),Tool (band),https://en.wikipedia.org/wiki/Tool_%28band%29,35599
+Toto_(band),Toto (band),https://en.wikipedia.org/wiki/Toto_%28band%29,36912
+Tracy_Chapman,Tracy Chapman,https://en.wikipedia.org/wiki/Tracy_Chapman,11547
+Traffic_(band),Traffic (band),https://en.wikipedia.org/wiki/Traffic_%28band%29,13327
+Train_(band),Train (band),https://en.wikipedia.org/wiki/Train_%28band%29,26735
+Traveling_Wilburys,Traveling Wilburys,https://en.wikipedia.org/wiki/Traveling_Wilburys,23509
+Travis_(band),Travis (band),https://en.wikipedia.org/wiki/Travis_%28band%29,21023
+Trivium_(band),Trivium (band),https://en.wikipedia.org/wiki/Trivium_%28band%29,29070
+Twenty_One_Pilots,Twenty One Pilots,https://en.wikipedia.org/wiki/Twenty_One_Pilots,38751
+Twisted_Sister,Twisted Sister,https://en.wikipedia.org/wiki/Twisted_Sister,26719
+U2,U2,https://en.wikipedia.org/wiki/U2,88197
+UB40,UB40,https://en.wikipedia.org/wiki/UB40,22434
+Uriah_Heep_(band),Uriah Heep (band),https://en.wikipedia.org/wiki/Uriah_Heep_%28band%29,38993
+Vampire_Weekend,Vampire Weekend,https://en.wikipedia.org/wiki/Vampire_Weekend,23924
+Van_Halen,Van Halen,https://en.wikipedia.org/wiki/Van_Halen,50949
+Van_Morrison,Van Morrison,https://en.wikipedia.org/wiki/Van_Morrison,78556
+Van_Zant_(band),Van Zant (band),https://en.wikipedia.org/wiki/Van_Zant_%28band%29,3318
+Velvet_Revolver,Velvet Revolver,https://en.wikipedia.org/wiki/Velvet_Revolver,21642
+Volbeat,Volbeat,https://en.wikipedia.org/wiki/Volbeat,11016
+W.A.S.P._(band),W.A.S.P. (band),https://en.wikipedia.org/wiki/W.A.S.P._%28band%29,19259
+Warrant_(American_band),Warrant (American band),https://en.wikipedia.org/wiki/Warrant_%28American_band%29,18302
+Weezer,Weezer,https://en.wikipedia.org/wiki/Weezer,51482
+White_Zombie_(band),White Zombie (band),https://en.wikipedia.org/wiki/White_Zombie_%28band%29,14514
+Whitesnake,Whitesnake,https://en.wikipedia.org/wiki/Whitesnake,63559
+X_(American_band),X (American band),https://en.wikipedia.org/wiki/X_%28American_band%29,14062
+X_Ambassadors,X Ambassadors,https://en.wikipedia.org/wiki/X_Ambassadors,11968
+Yes_(band),Yes (band),https://en.wikipedia.org/wiki/Yes_%28band%29,61809
+ZZ_Top,ZZ Top,https://en.wikipedia.org/wiki/ZZ_Top,24211
+rock_music,rock music,https://en.wikipedia.org/wiki/rock_music,86451
